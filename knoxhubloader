@@ -1,4 +1,4 @@
-local cooldown = 13
+local cooldown = 25
 local now = os.clock()
 
 if _G.LastExecTime and (now - _G.LastExecTime) < cooldown then
